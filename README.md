@@ -1,6 +1,6 @@
 # Hi, I'm Panthadeep (Panth) 👋
 
-B.Tech Computer Science student at **SRM Institute of Science & Technology** (GPA 9.65) and former **Machine Learning Intern** at Fox Trading (1stop). I build predictive models, backend systems and apps that solve practical problems.
+B.Tech Computer Science student at **SRM Institute of Science & Technology** and former **Machine Learning Intern** at Fox Trading (1stop). I build predictive models, backend systems and apps that solve practical problems.
 
 ## 🔭 What I'm up to
 
